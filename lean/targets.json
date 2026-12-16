@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-065807-6C40-CubicalLowerBoundForMeanCellDiameter",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "50efc6186db9c2100667911eeed332e289afa698dc225220bac9c8d40e87f8df",
+      "source": {
+        "revision": "7529bda60f2abdb0b6e323e83792b008c28fd082",
+        "path": "README.md",
+        "sha256": "3c8c113853f3cc4caebe9062b320c495153299153788ef0bbfe672f8da2c0940",
+        "authors": [
+          "Antoine Deza",
+          "Feng Xie"
+        ],
+        "locator": "Open Problem Garden, node 605, Discussion, cubical lower bound",
+        "prior_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 8."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $d\\ge1$ and $n\\ge2d$, the maximum mean diameter satisfies $\\Delta(d,n)\\ge d\\binom{n-d}{d}/\\binom{n-1}{d}$.",
+          "title": "Cubical lower bound for the largest mean cell diameter",
+          "value": "The estimate shows that no smaller constant can replace the proposed dimension bound at fixed dimension."
+        },
+        "zh": {
+          "statement": "当 $d\\ge1$ 且 $n\\ge2d$ 时，最大平均直径满足 $\\Delta(d,n)\\ge d\\binom{n-d}{d}/\\binom{n-1}{d}$。",
+          "title": "立方体胞腔给出的最大平均直径下界",
+          "value": "固定维数时，该下界说明主猜想中的维数不能换成更小的常数。"
+        }
+      }
+    }
+  }
 }

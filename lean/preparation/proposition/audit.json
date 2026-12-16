@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Twice the dimension makes the numerator choose factor exactly one.",
+      "clause": "size",
+      "conclusion": "Dividing by the total bounded count gives the claimed lower bound. Intervals verify dimension one.",
+      "definitions": "Twice the dimension is the first allowed hyperplane count.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All positive dimensions with at least twice as many planes are included.",
+      "scope_and_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 8.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Twice the dimension makes the numerator choose factor exactly one.",
+      "clause": "maximum",
+      "conclusion": "Dividing by the total bounded count gives the claimed lower bound. Intervals verify dimension one.",
+      "definitions": "The witness attains the unrestricted maximum over the simple arrangements.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All positive dimensions with at least twice as many planes are included.",
+      "scope_and_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 8.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Twice the dimension makes the numerator choose factor exactly one.",
+      "clause": "estimate",
+      "conclusion": "Dividing by the total bounded count gives the claimed lower bound. Intervals verify dimension one.",
+      "definitions": "The ratio compares guaranteed cubes with all bounded chambers.",
+      "dependencies": "Bounded chamber closures are polytopes with finite connected vertex graphs.",
+      "hypotheses": "Unique intersections of dimension many planes and exclusion of larger concurrence express simplicity.",
+      "nonvacuity": "Distinct real parameters give Vandermonde normals and offsets of degree equal to the dimension, ensuring simple arrangements.",
+      "quantifiers": "All positive dimensions with at least twice as many planes are included.",
+      "scope_and_credit": "Antoine Deza and Feng Xie, Hyperplane Arrangements with Large Average Diameter, Proposition 8.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ca7628c4c152a1028ab70595847dee85493a5f5ff25cf3f323b8c4302a8166d6",
+  "repository": "lean4human/L4H-20261216-065807-6C40-CubicalLowerBoundForMeanCellDiameter",
+  "reviewer_operation": "site-review-KTREohuYH_pyRi_1kuutaoydiymlmwjyo96a3yFWhDI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Deza and Xie Proposition 8 constructs at least the indicated number of cubical chambers. Each contributes the dimension in graph distance and the others contribute nonnegative amounts. Dividing by the total bounded count gives the claimed lower bound. Intervals verify dimension one.",
+  "source_digest": "3c8c113853f3cc4caebe9062b320c495153299153788ef0bbfe672f8da2c0940",
+  "target_id": "proposition"
+}
